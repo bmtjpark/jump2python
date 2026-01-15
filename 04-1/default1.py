@@ -9,4 +9,4 @@ def say_myself(name, old, man=True):
 
 
 say_myself("박응용", 27)
-say_myself("박응용", 27, True)
+say_myself("박응례", 25, False)
